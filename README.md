@@ -1,5 +1,9 @@
 # Token Radar — radar-3 (replacement entry for Kind Plasma)
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/konservasilingkungan5-alt/makefun-token-radar-20261203/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/konservasilingkungan5-alt/makefun-token-radar-20261203/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A replacement version of the [Kind Plasma](https://make.fun/bounty/token-radar-01?post=01a21b49-833e-77e2-834c-6f89b80c19cb#feed)
 entry for the make.fun bounty
 [Build the best token launch radar](https://make.fun/bounty/token-radar-01)
